@@ -21,10 +21,10 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
   gap: 0.8rem;
   position: relative;
-  min-height: 560px;
 }
 
 /* Badge */
@@ -148,12 +148,11 @@
     align-items: stretch;
     padding-bottom: 2rem;
   }
-  .hero-center { min-height: 480px; }
 }
 
 @media (max-width: 640px) {
   .hero-inner  { padding: 1.5rem 1rem 2rem; gap: 1.5rem; }
-  .hero-center { gap: 0.6rem; min-height: 380px; }
+  .hero-center { gap: 0.6rem; }
   .hero-stats  { gap: 1rem; }
   .stat-n      { font-size: 1rem; }
 }

@@ -1,5 +1,4 @@
 import OrderPanel from './OrderPanel'
-import BurgerShowcase from './BurgerShowcase'
 import './HeroSection.css'
 
 export default function HeroSection() {
@@ -10,7 +9,7 @@ export default function HeroSection() {
         {/* Left: Order panel */}
         <OrderPanel />
 
-        {/* Center: Burger showcase */}
+        {/* Center: Hero copy */}
         <div className="hero-center">
           <div className="hero-badge">
             <span className="badge-dot" />
@@ -21,7 +20,6 @@ export default function HeroSection() {
             <span className="hl-big">ULTIMATE</span><br/>
             <span className="hl-italic">Burger</span>
           </h1>
-          <BurgerShowcase />
           <p className="hero-tagline">
             Flame-kissed. Stack-crafted. Legendary.
           </p>

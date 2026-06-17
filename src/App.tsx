@@ -1,17 +1,16 @@
 import Navbar from './components/Navbar'
 import BackgroundEffects from './components/BackgroundEffects'
-import BurgerShowcase from './components/BurgerShowcase'
-import OrderSection from './components/OrderSection'
+import HeroSection from './components/HeroSection'
 import Footer from './components/Footer'
+import './styles/app.css'
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-char-950 text-white font-body">
+    <div className="app">
       <BackgroundEffects />
       <Navbar />
-      <main className="relative">
-        <BurgerShowcase />
-        <OrderSection />
+      <main>
+        <HeroSection />
       </main>
       <Footer />
     </div>
